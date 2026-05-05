@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architect | Generador de Estructura de Proyectos</title>
+    <meta name="description" content="Genera estructuras de carpetas profesionales para tus proyectos siguiendo las mejores prácticas.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="blob"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="container">
+        <header>
+            <h1>Architect</h1>
+            <p class="subtitle">Generador de Estructuras de Proyecto Estándar</p>
+        </header>
+
+        <section class="controls">
+            <div class="select-wrapper">
+                <select id="languageSelect">
+                    <option value="" disabled selected>Selecciona un Lenguaje / Framework</option>
+                    <optgroup label="Frontend">
+                        <option value="react-vite">React (Vite)</option>
+                        <option value="nextjs-app">Next.js (App Router)</option>
+                        <option value="vue-standard">Vue.js (Standard)</option>
+                    </optgroup>
+                    <optgroup label="Backend">
+                        <option value="nodejs-express">Node.js (Express)</option>
+                        <option value="python-fastapi">Python (FastAPI)</option>
+                        <option value="python-django">Python (Django)</option>
+                        <option value="go-standard">Go (Standard Layout)</option>
+                    </optgroup>
+                    <optgroup label="Sistemas">
+                        <option value="rust-cargo">Rust (Cargo)</option>
+                    </optgroup>
+                </select>
+            </div>
+            <button id="copyBtn" class="btn btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                Copiar Árbol
+            </button>
+        </section>
+
+        <section class="output-area">
+            <div id="copyBadge" class="copy-badge">¡Copiado!</div>
+            <pre id="treeOutput">Selecciona una opción arriba para generar el árbol de directorios...</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
